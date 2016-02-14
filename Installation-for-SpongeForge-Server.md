@@ -68,3 +68,5 @@ Save this file.
 Finally we need to reset the world to get the new VoidCraft terrain generation. You can do this by deleting the folder "<where-you-installed-minecraftforge-server>/world". Now run the server again using the "run.bat" file you created. When it has finished initializing, you can connect again with your client.
 
 If you have spawned near an ocean biome, the effects of VoidCraft should be immediately obvious. If you have not been so lucky, walk/fly around until you find one. Oh, one last thing, be careful digging down!
+
+**TODO**: Explain how to adjust structure and ore generation to be more suitable.
