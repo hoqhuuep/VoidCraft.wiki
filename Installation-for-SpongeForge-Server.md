@@ -45,8 +45,26 @@ Create a new text file in the directory "<where-you-installed-minecraftforge-ser
 
 The first time you run the server it will crash as you need to accept the Minecraft [EULA](https://account.mojang.com/documents/minecraft_eula). If you do choose the except this EULA, open the file "<where-you-installed-minecraftforge-server>/eula.txt" and set "eula=true". Save, then run the server again.
 
-When the server has finished initializing, fire up a vanilla Minecraft client and connect to your server using the address "localhost". If this works, you're ready to install VoidCraft!
+When the server has finished initializing, fire up a vanilla Minecraft client and connect to your server using the address "localhost". If this works, you're ready to install VoidCraft! 
 
 ## Installing VoidCraft
 
-TODO
+Download the latest "VoidCraft.jar" from here: https://github.com/hoqhuuep/VoidCraft/releases.
+
+If your MinecraftForge server is still running, stop it by typing "stop" into the server's console.
+
+Copy the "VoidCraft.jar" file into "<where-you-installed-minecraftforge-server>/mods", you should already have the SpongeForge file in this folder.
+
+Navigate to "<where-you-installed-minecraftforge-server>/config/sponge/worlds/overworld/world/" and open world.conf using your favorite text editor. Scroll to the bottom of the file and add a line `world-generation-modifiers=["voidcraft:terrain"]` just before the final "}". Like this:
+```
+        # Enable if this world should be registered.
+        world-enabled=true
+    }
+    world-generation-modifiers=["voidcraft:terrain"]
+}
+```
+Save this file.
+
+Finally we need to reset the world to get the new VoidCraft terrain generation. You can do this by deleting the folder "<where-you-installed-minecraftforge-server>/world". Now run the server again using the "run.bat" file you created. When it has finished initializing, you can connect again with your client.
+
+If you have spawned near an ocean biome, the effects of VoidCraft should be immediately obvious. If you have not been so lucky, walk/fly around until you find one. Oh, one last thing, be careful digging down!
