@@ -1,6 +1,6 @@
 ## Overview
 
-VoidCraft is a SpongeAPI plugin. There are 2 primary implementations of the SpongeAPI available, these are SpongeForge  and SpongeVanilla (for more info see [Choosing an Implementation](https://docs.spongepowered.org/en/server/getting-started/implementations/index.html)). I have only tested VoidCraft with SpongeForge. I am unsure if SpongeVanilla currently implements the World-Generator API. These instructions will guide you through the process of setting up your own SpongeForge server and creating a new world using VoidCraft.
+VoidCraft is a SpongeAPI plugin. There are 2 primary implementations of SpongeAPI available, these are SpongeForge  and SpongeVanilla (for more info see [Choosing an Implementation](https://docs.spongepowered.org/en/server/getting-started/implementations/index.html)). I have only tested VoidCraft with SpongeForge. I am unsure if SpongeVanilla currently implements the World-Generator API. These instructions will guide you through the process of setting up your own SpongeForge server and creating a new world using VoidCraft.
 
 If you would like to use VoidCraft for a singleplayer world, you can instead follow the instructions to install the SpongeForge client. (Coming soon!)
 
@@ -19,7 +19,7 @@ At the time of writing **SpongeForge requires at least Java 1.8.0_40**. You can 
 
 SpongeForge is available from here: http://files.minecraftforge.net/spongepowered. Select the link "Download Recommended > Mod". At the time of writing this is version "1.8.9 - 3.1.0-BETA-1046". If you are having trouble running VoidCraft with the latest recommended version, you can try getting this exact version from the "Show all downloads" section on the same page.
 
-You should now have downloaded a file with a name similar to "spongeforge-1.8.9-**1691**-3.1.0-BETA-1046.jar". Take note of the number I have emboldened. This is the version of MinecraftForge this build of SpongeForge is compatible with. You will need to know this for the next step. For more information about these numbers see [Reading the Download Filename](https://docs.spongepowered.org/en/server/getting-started/implementations/spongeforge.html#reading-the-download-filename).
+You should now have downloaded a file with a name similar to "spongeforge-1.8.9-**1691**-3.1.0-BETA-1046.jar". Take note of the number I have emboldened. This is the version of MinecraftForge required to use this build of SpongeForge. You will need to know this for the next step. For more information about these numbers see [Reading the Download Filename](https://docs.spongepowered.org/en/server/getting-started/implementations/spongeforge.html#reading-the-download-filename).
 
 ## Downloading MinecraftForge
 
@@ -27,13 +27,13 @@ SpongeForge (an implementation of the SpongeAPI) is itself a MinecraftForge mod.
 
 IMPORTANT: you need to download the exact version of MinecraftForge required by the version of SpongeForge you have downloaded. In my case this is **1691**, but please check the MinecraftForge version number in the name of the SpongeForge file you have downloaded. For more information about these numbers see [Reading the Download Filename](https://docs.spongepowered.org/en/server/getting-started/implementations/spongeforge.html#reading-the-download-filename).
 
-Now that you are sure you know which MinecraftForge version you need to download, please look for this version under the "Show all downloads" section on this page: http://files.minecraftforge.net/. In my case this is version "11.15.0.**1691**". As I am running Microsoft Windows, I select the "Installer-win" link next to this version. The file I have downloaded is "forge-1.8.9-11.15.0.**1691**-installer-win.exe".
+Now that you know which MinecraftForge version you need to download, please look for this version under the "Show all downloads" section on this page: http://files.minecraftforge.net/. In my case this is version "11.15.0.**1691**". As I am running Microsoft Windows, I select the "Installer-win" link next to this version. The file I have downloaded is "forge-1.8.9-11.15.0.**1691**-installer-win.exe".
 
 ## Installing MinecraftForge Server
 
 Now that you have downloaded the correct version of MinecraftForge for the latest recommended release of SpongeForge, it's time to install the MinecraftForge server.
 
-Run installer you have downloaded, it should have a name similar to "forge-1.8.9-11.15.0.1691-installer-win.exe". Select the "Install server" option and browse for an empty directory to install the server to. Click OK. Wait for the installer to finish.
+Run installer you have downloaded, it should have a name similar to "forge-1.8.9-11.15.0.1691-installer-win.exe". Select the "Install server" option and browse for an empty directory to install the server. Click OK. Wait for the installer to finish.
 
 ## Installing SpongeForge
 
