@@ -70,8 +70,31 @@ Navigate to "\<where-you-installed-minecraftforge-server\>/config/sponge/worlds/
 ```
 Save this file.
 
+Edit the file "\<where-you-installed-minecraftforge-server\>/server.properties" and change the following 2 properties:
+```
+level-type=CUSTOMIZED
+generator-settings={"coordinateScale"\:684.412,"heightScale"\:684.412,"lowerLimitScale"\:512.0,"upperLimitScale"\:512.0,"depthNoiseScaleX"\:200.0,"depthNoiseScaleZ"\:200.0,"depthNoiseScaleExponent"\:0.5,"mainNoiseScaleX"\:80.0,"mainNoiseScaleY"\:160.0,"mainNoiseScaleZ"\:80.0,"baseSize"\:8.5,"stretchY"\:12.0,"biomeDepthWeight"\:1.0,"biomeDepthOffset"\:0.0,"biomeScaleWeight"\:1.0,"biomeScaleOffset"\:0.0,"seaLevel"\:63,"useCaves"\:true,"useDungeons"\:true,"dungeonChance"\:8,"useStrongholds"\:true,"useVillages"\:true,"useMineShafts"\:false,"useTemples"\:true,"useMonuments"\:false,"useRavines"\:true,"useWaterLakes"\:true,"waterLakeChance"\:4,"useLavaLakes"\:true,"lavaLakeChance"\:80,"useLavaOceans"\:false,"fixedBiome"\:-1,"biomeSize"\:4,"riverSize"\:4,"dirtSize"\:33,"dirtCount"\:10,"dirtMinHeight"\:0,"dirtMaxHeight"\:256,"gravelSize"\:33,"gravelCount"\:8,"gravelMinHeight"\:0,"gravelMaxHeight"\:256,"graniteSize"\:33,"graniteCount"\:10,"graniteMinHeight"\:0,"graniteMaxHeight"\:80,"dioriteSize"\:33,"dioriteCount"\:10,"dioriteMinHeight"\:0,"dioriteMaxHeight"\:80,"andesiteSize"\:33,"andesiteCount"\:10,"andesiteMinHeight"\:0,"andesiteMaxHeight"\:80,"coalSize"\:17,"coalCount"\:20,"coalMinHeight"\:0,"coalMaxHeight"\:128,"ironSize"\:9,"ironCount"\:20,"ironMinHeight"\:0,"ironMaxHeight"\:64,"goldSize"\:9,"goldCount"\:4,"goldMinHeight"\:0,"goldMaxHeight"\:41,"redstoneSize"\:8,"redstoneCount"\:24,"redstoneMinHeight"\:0,"redstoneMaxHeight"\:25,"diamondSize"\:8,"diamondCount"\:3,"diamondMinHeight"\:0,"diamondMaxHeight"\:25,"lapisSize"\:7,"lapisCount"\:2,"lapisCenterHeight"\:21,"lapisSpread"\:21}
+
+```
+This disables abandoned mineshafts and ocean monuments as they do not generate well with VoidCraft terrain. (Actually in the current version of SpongeForge/MinecraftForge I am testing, mineshafts are still generated... but hopefully this is fixed soon!). It also adjusts the distribution of ores to be more reasonable given the amount of terrain that has been carved away.
+
+The changes from default are given in the table below. Of course you can make further modifications if you like.
+
+| Key | Default | Recommended |
+| --- | --- | --- |
+| useMineShafts | true | false |
+| useMonuments | true | false |
+| goldCount | 2 | 4 |
+| goldMaxHeight | 32 | 41 |
+| redstoneCount | 8 | 24 |
+| redstoneMaxHeight | 16 | 25 |
+| diamondCount | 1 | 3 |
+| diamondMaxHeight | 16 | 25 |
+| lapisCount | 1 | 2 |
+| lapisCenterHeight | 16 | 21 |
+| lapisSpread | 16 | 21 |
+
 Finally we need to reset the world to get the new VoidCraft terrain generation. You can do this by deleting the folder "\<where-you-installed-minecraftforge-server\>/world". Now run the server again using the "run.bat" file you created. When it has finished initializing, you can connect again with your client.
 
 If you have spawned near an ocean biome, the effects of VoidCraft should be immediately obvious. If you have not been so lucky, walk/fly around until you find one. Oh, one last thing, be careful digging down!
 
-**TODO**: Explain how to adjust structure and ore generation to be more suitable.
