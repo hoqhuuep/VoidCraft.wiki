@@ -2,7 +2,7 @@
 
 VoidCraft is a SpongeAPI plugin. There are 2 primary implementations of SpongeAPI available, these are SpongeForge  and SpongeVanilla (for more info see [Choosing an Implementation](https://docs.spongepowered.org/en/server/getting-started/implementations/index.html)). I have only tested VoidCraft with SpongeForge. I am unsure if SpongeVanilla currently implements the World-Generator API. These instructions will guide you through the process of setting up your own SpongeForge server and creating a new world using VoidCraft.
 
-If you would like to use VoidCraft for a singleplayer world, you can instead follow the instructions to install the SpongeForge client. (Coming soon!)
+If you would like to use VoidCraft for a singleplayer world, you can instead follow [these instructions](https://github.com/hoqhuuep/VoidCraft/wiki/Installation-for-SpongeForge-Client).
 
 ## References
 
