@@ -33,5 +33,5 @@ If you do not wish to install Gradle, you can replace "gradle" with "gradlew" in
 To build the Sponge plugin:
 
 ```
-gradle sponge
+gradle build
 ```
