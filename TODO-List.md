@@ -1,3 +1,2 @@
-* Disable [Ocean Monuments](http://minecraft.gamepedia.com/Generated_structures#Ocean_monument).
-* (optionally) Disable [Abandoned Mine Shafts](http://minecraft.gamepedia.com/Generated_structures#Abandoned_mine_shaft).
-* Adjust ore generation heights so that all ores can still be found.
+* Use own Noise generator and factor VoidCraft logic into library to decouple from Sponge.
+* Optional variable height islands when integrating with IslandCraft.
