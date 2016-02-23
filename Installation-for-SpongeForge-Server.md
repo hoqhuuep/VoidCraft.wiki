@@ -48,7 +48,7 @@ pause
 ```
 (where \<name-of-forge-jar\> is something similar to "forge-1.8.9-11.15.0.1691-universal.jar"). Save this file, then run it.
 
-The first time you run the server it will crash as you need to accept the Minecraft [EULA](https://account.mojang.com/documents/minecraft_eula). If you do choose the except this EULA, open the file "<where-you-installed-minecraftforge-server>/eula.txt" and set "eula=true". Save, then run the server again.
+The first time you run the server it will crash as you need to accept the Minecraft [EULA](https://account.mojang.com/documents/minecraft_eula). If you do choose the except this EULA, open the file "\<where-you-installed-minecraftforge-server\>/eula.txt" and set "eula=true". Save, then run the server again.
 
 When the server has finished initializing, fire up a vanilla Minecraft client and connect to your server using the address "localhost". If this works, you're ready to install VoidCraft! 
 
